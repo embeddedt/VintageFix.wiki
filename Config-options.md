@@ -10,7 +10,7 @@ If the [Modernity](https://legacy.curseforge.com/minecraft/texture-packs/moderni
 
 ## `mixin.blockstates`
 
-Significantly reduces the memory usage & construction time of block states by backporting [FerriteCore](https://www.curseforge.com/minecraft/mc-mods/ferritecore)'s optimizations.
+Significantly reduces the memory usage & construction time of block states by backporting [FerriteCore](https://www.curseforge.com/minecraft/mc-mods/ferritecore)'s optimizations. Disabling this option will significantly reduce the effectiveness of the mod.
 
 ## `mixin.branding`
 
@@ -39,6 +39,8 @@ Implements some minor optimizations (inspired by modern versions of Minecraft & 
 ## `mixin.dynamic_resources`
 
 Rewrites the game's model loading & baking systems to be dynamic, loading models when they are first accessed or rendered, rather than all at startup. Models are also allowed to unload if they have not been used in a while. This massively improves runtime memory usage & also reduces launch time somewhat. Partially compatible with OptiFine, but there may be some bugs/crashes and using large texture packs may not work.
+
+Disabling this option will significantly reduce the effectiveness of the mod.
 
 ## `mixin.dynamic_structures`
 
